@@ -9,8 +9,8 @@ CONNECTION_STRING = (
     "DRIVER={ODBC Driver 18 for SQL Server};"
     "SERVER=189.112.7.201,9002;"
     "DATABASE=master;"
-    "UID=usr_patos;"
-    "PWD=sP+5Po>t51ymr^?J;"
+    "UID='inclua seu usuário';"
+    "'inclua sua senha';"
     "TrustServerCertificate=yes;"
 )
 
